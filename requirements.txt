@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+matplotlib
+pandas
+numpy
+scikit-learn
+Pillow
