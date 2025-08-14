@@ -13,6 +13,10 @@ load_dotenv()
 
 app = FastAPI()
 
+@app.get("/")
+def root():
+    return {"status": "ok"}
+
 @app.post("/api/")
 async def process_request(files: list[UploadFile] = File(...)):
     question_text = None
